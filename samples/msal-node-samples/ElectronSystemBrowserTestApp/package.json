@@ -62,7 +62,7 @@
         "react": "^19.2.1",
         "react-bootstrap": "^2.7.2",
         "react-dom": "^19.2.1",
-        "react-router-dom": "^6.9.0"
+        "react-router-dom": "^7.18.7"
     },
     "config": {
         "forge": {
